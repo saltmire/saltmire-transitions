@@ -10,6 +10,8 @@ pixelate dissolve, all built in. Drop-in autoload, no setup.
 Part of the **Saltmire** game-feel family (see also
 [Saltmire Juice](https://saltmire.itch.io/saltmire-juice)).
 
+![preview](media/preview.gif)
+
 ```gdscript
 # Change scene with a transition:
 Transition.to("res://levels/level_2.tscn", "circle")
