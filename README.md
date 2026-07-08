@@ -58,6 +58,10 @@ Your shader just needs a `uniform float progress` going `0.0 → 1.0` (covered).
 This addon was built with AI assistance and reviewed/tested by a human in Godot
 4.6. Code is MIT — read it, fork it, ship it.
 
+## ⚡ Want the whole combo in one call?
+
+[Juice](https://saltmire.itch.io/saltmire-juice), [FX](https://saltmire.itch.io/saltmire-fx), [Trail](https://saltmire.itch.io/saltmire-trail), [Spark](https://saltmire.itch.io/saltmire-spark) and Transitions are free and standalone. **[Saltmire Impact](https://saltmire.itch.io/saltmire-impact)** wires the whole family into one-line combo hits — shake + flash + particles + slow-mo from a single call. If Transitions saved you time, Impact saves you the wiring.
+
 ## License
 
 MIT © 2026 Saltmire. See [LICENSE.txt](LICENSE.txt).
